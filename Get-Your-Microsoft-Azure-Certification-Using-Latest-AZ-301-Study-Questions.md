@@ -26,4 +26,4 @@ Examslearning.com works to satisfy you and if you are left in doubt that won’t
 Examslearning is your source of updated and high quality AZ-301 Azure Training. Get them at: 
 [http://www.examslearning.com/az-301-dumps](http://www.examslearning.com/az-301-dumps)
 
-![](https://i.ibb.co/X7BZzyj/AZ-301-Exam-Dumps.jpg" alt="AZ-301-Exam-Dumps)
+https://i.ibb.co/X7BZzyj/AZ-301-Exam-Dumps.jpg
